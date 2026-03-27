@@ -1,4 +1,4 @@
-# Enhancing-Cyber-attack-Response-with-an-Automated-Analysis-Platform-
+# Enhancing-Cyber-attack-Response-with-an-Automated-Analysis-Platform
 An intelligent automated analysis platform designed to enhance cyber-attack detection, analysis, and response. This project integrates machine learning models and rule-based techniques to analyze security events in real time, identify potential cyber threats, prioritize incidents, and assist security teams with faster and more accurate responses.
 
 ================================================================================
